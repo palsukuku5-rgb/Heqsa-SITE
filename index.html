@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Heqsa - Profile</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #000;
+}
+
+/* subtle grid background */
+.bg {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(#00000010 1px, transparent 1px),
+                    linear-gradient(90deg, #00000010 1px, transparent 1px);
+  background-size: 40px 40px;
+  z-index: 0;
+}
+
+/* layout */
+.container {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px;
+  z-index: 1;
+}
+
+/* clean card */
+.card {
+  background: #fff;
+  border: 2px solid #000;
+  padding: 25px;
+  margin-bottom: 20px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* title */
+h1 {
+  font-size: 50px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+h2 {
+  border-bottom: 2px solid #000;
+  padding-bottom: 5px;
+}
+
+/* anime section */
+.anime {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.anime img {
+  width: 180px;
+  height: auto;
+  filter: grayscale(100%);
+  border: 2px solid #000;
+}
+
+/* music grid */
+.music {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.music iframe {
+  width: 100%;
+  height: 152px;
+  border: 2px solid #000;
+}
+
+/* links */
+a {
+  display: inline-block;
+  margin-right: 10px;
+  padding: 8px 12px;
+  border: 2px solid #000;
+  text-decoration: none;
+  color: #000;
+  transition: 0.2s;
+}
+
+a:hover {
+  background: #000;
+  color: #fff;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+  <!-- PROFILE -->
+  <div class="card">
+    <h1>HEQSA</h1>
+    <p>Clean Black & White Portfolio</p>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="card">
+    <h2>ABOUT ME</h2>
+    <p>Gaming • Coding • Anime • Music</p>
+    <p>Discord: h3qxaa</p>
+    <p>TikTok: @h3qxa</p>
+    <p>Roblox: H3qxaFPS</p>
+  </div>
+
+  <!-- ANIME CHARACTER -->
+  <div class="card anime">
+    <img src="https://static.wikia.nocookie.net/airgear/images/8/8f/Ikki_Kurogane.png" alt="Kurogane Ikki">
+    <div>
+      <h2>KUROGANE IKKI</h2>
+      <p>Anime character reference panel</p>
+      <p>Style: calm, strong, disciplined fighter</p>
+    </div>
+  </div>
+
+  <!-- MUSIC -->
+  <div class="card">
+    <h2>🔥 TIKTOK GLOBAL HITS (RAP / HIPHOP / DRILL)</h2>
+
+    <div class="music">
+
+      <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DX0XUsuxWHRQd"></iframe>
+
+      <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DX4SBhb3fqCJd"></iframe>
+
+      <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DX1lVhptIYRda"></iframe>
+
+      <iframe src="https://open.spotify.com/embed/playlist/37i9dQZF1DX6GwdWRQMQpq"></iframe>
+
+    </div>
+  </div>
+
+  <!-- LINKS -->
+  <div class="card">
+    <h2>CONNECT</h2>
+    <a href="https://www.tiktok.com/@h3qxa" target="_blank">TikTok</a>
+    <a href="https://discord.com" target="_blank">Discord</a>
+  </div>
+
+</div>
+
+</body>
+</html>
